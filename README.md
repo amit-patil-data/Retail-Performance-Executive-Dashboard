@@ -56,4 +56,6 @@ This dashboard helps management monitor business performance and identify opport
 Aspiring Data Analyst  
 Pune, Maharashtra, India
 
+## 📸 Dashboard Preview
 
+![Retail Performance Dashboard](Retail_Dashboard_Preview.png)
