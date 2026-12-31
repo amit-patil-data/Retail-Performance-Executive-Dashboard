@@ -50,12 +50,17 @@ This dashboard helps management monitor business performance and identify opport
 - Focus on improving profitability in lower-margin categories.
 - Monitor monthly sales trends for better inventory planning.
 - Use category and regional performance to prioritize business strategies.
+  
+## 📸 Dashboard Preview
+
+![Retail Performance Dashboard](Retail_Dashboard_Preview.png
+
+## 📥 Download Project File
+
+[Download Retail Sales & Profitability Dashboard (Excel)](Retail_Sales_Profitability_Analytics.xlsx)
 
 ## 👨‍💻 Project Created By
 **Amit Patil**  
 Aspiring Data Analyst  
 Pune, Maharashtra, India
 
-## 📸 Dashboard Preview
-
-![Retail Performance Dashboard](Retail_Dashboard_Preview.png)
