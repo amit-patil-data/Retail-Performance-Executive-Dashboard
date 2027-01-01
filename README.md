@@ -53,7 +53,7 @@ This dashboard helps management monitor business performance and identify opport
   
 ## 📸 Dashboard Preview
 
-![Retail Performance Dashboard](Retail_Dashboard_Preview.png
+![Retail Dashboard Preview](Retail_Dashboard_Preview.png)
 
 ## 📥 Download Project File
 
